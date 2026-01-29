@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastery Meta Ads - Hanya 20rb</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <header class="bg-blue-600 text-white py-16 px-4 text-center">
+        <span class="bg-yellow-400 text-blue-900 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Terbatas untuk 50 Orang Pertama</span>
+        <h1 class="text-4xl md:text-6xl font-extrabold mt-4 leading-tight">Jago Meta Ads dalam <br><span class="text-yellow-400">10 Pertemuan</span></h1>
+        <p class="mt-6 text-lg md:text-xl opacity-90 max-w-2xl mx-auto">Bongkar rahasia jualan laris manis lewat Facebook & Instagram Ads dari nol sampai mahir.</p>
+        
+        <div class="mt-10">
+            <p class="text-sm line-through opacity-70">Harga Normal: Rp 499.000</p>
+            <div class="text-5xl font-bold mt-1">Cuma Rp 20.000</div>
+            <a href="https://wa.me/NOMOR_WA_ANDA?text=Halo%20saya%20mau%20daftar%20kelas%20Meta%20Ads" class="inline-block mt-8 bg-yellow-400 hover:bg-yellow-500 text-blue-900 font-extrabold py-4 px-10 rounded-xl text-xl transition-all transform hover:scale-105 shadow-xl">DAFTAR SEKARANG</a>
+        </div>
+    </header>
+
+    <section class="max-w-4xl mx-auto py-16 px-4">
+        <h2 class="text-2xl md:text-3xl font-bold text-center mb-12">Apa yang akan Anda pelajari?</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+            <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-blue-600">
+                <h3 class="font-bold text-lg">10x Pertemuan Intensif</h3>
+                <p class="text-slate-600 text-sm mt-2">Materi terstruktur mulai dari Riset Audiens hingga Scale-up iklan.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-blue-600">
+                <h3 class="font-bold text-lg">Full Praktik</h3>
+                <p class="text-slate-600 text-sm mt-2">Bukan cuma teori. Kita langsung buka Dashboard dan setting iklan bareng.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-blue-600">
+                <h3 class="font-bold text-lg">Grup Diskusi Exclusive</h3>
+                <p class="text-slate-600 text-sm mt-2">Bebas tanya jawab sepuasnya di grup alumni kelas.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-blue-600">
+                <h3 class="font-bold text-lg">Copywriting & Konten</h3>
+                <p class="text-slate-600 text-sm mt-2">Tips membuat iklan yang bikin orang pengen klik terus.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-slate-200 py-12 px-4 text-center">
+        <p class="text-lg font-medium text-slate-700 italic">"Materi daging banget, harganya nggak masuk akal murahnya!"</p>
+        <p class="mt-2 font-bold text-blue-600">— Budi, Alumni Batch 1</p>
+    </section>
+
+    <footer class="py-16 px-4 text-center bg-white">
+        <h2 class="text-3xl font-bold">Slot Sangat Terbatas!</h2>
+        <p class="mt-4 text-slate-600">Amankan posisi Anda sebelum harga naik kembali ke normal.</p>
+        <a href="https://wa.me/NOMOR_WA_ANDA?text=Halo%20saya%20mau%20daftar%20kelas%20Meta%20Ads" class="inline-block mt-8 bg-green-500 hover:bg-green-600 text-white font-extrabold py-4 px-10 rounded-xl text-xl transition-all shadow-lg">HUBUNGI ADMIN VIA WA</a>
+        <p class="mt-6 text-xs text-slate-400">&copy; 2026 Mastery Meta Ads. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
